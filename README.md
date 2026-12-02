@@ -4,7 +4,7 @@
 
 ## 下载
 
-[下载罗小黑 1.4.1（ZIP）](downloads/LuoXiaoHei-1.4.1-macOS-arm64.zip)
+[下载罗小黑 1.4.1（ZIP）](https://github.com/j-ching/xiaohei-desk/releases/download/v1.4.1/LuoXiaoHei-1.4.1-macOS-arm64.zip)
 
 适用于搭载 Apple 芯片、运行 macOS 13 或更新版本的 Mac。解压后打开 `罗小黑.app`。此版本使用本地签名，在其他 Mac 上打开时可能会被系统拦截。
 

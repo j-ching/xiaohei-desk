@@ -6,3 +6,6 @@ xcuserdata/
 
 # local agent config
 /.qoder/
+
+# release artifacts, distributed via GitHub Releases
+/downloads/
