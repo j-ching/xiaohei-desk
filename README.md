@@ -2,6 +2,12 @@
 
 罗小黑是一个原生 AppKit 菜单栏应用，支持 macOS 13 或更新版本。
 
+## 下载
+
+[下载罗小黑 1.4.1（ZIP）](downloads/LuoXiaoHei-1.4.1-macOS-arm64.zip)
+
+适用于搭载 Apple 芯片、运行 macOS 13 或更新版本的 Mac。解压后打开 `罗小黑.app`。此版本使用本地签名，在其他 Mac 上打开时可能会被系统拦截。
+
 ## 构建和运行
 
 在 Xcode 中打开 `LuoXiaoHei.xcodeproj`，选择共享的 `LuoXiaoHei` Scheme 和 `My Mac`，按 `⌘R` 运行。工程默认使用本地签名。
