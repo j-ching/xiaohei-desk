@@ -1,0 +1,348 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AAAAAAAAAAAAAAAAAAAAAAAC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAAD /* AppDelegate.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAAAE /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAAF /* main.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA10 /* CatPose.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA11 /* CatPose.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA12 /* LandingCrater.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA13 /* LandingCrater.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA14 /* Particle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA15 /* Particle.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA16 /* PetBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA17 /* PetBrain.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA18 /* PetConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA19 /* PetConfiguration.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA1A /* PreviewRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA1B /* PreviewRenderer.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA1C /* SelfTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA1D /* SelfTest.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA1E /* CatSprites.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA1F /* CatSprites.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA20 /* CraterArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA21 /* CraterArt.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA22 /* HeixiuSprite.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA23 /* HeixiuSprite.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA24 /* PetEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA25 /* PetEffects.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA26 /* InputMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA27 /* InputMonitor.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA28 /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA29 /* Log.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA2A /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA2B /* Settings.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA2C /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA2D /* Onboarding.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA2E /* PetController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA2F /* PetController.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA30 /* PetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA31 /* PetViews.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA32 /* SettingsWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA33 /* SettingsWindow.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA34 /* StatusMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA35 /* StatusMenu.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA36 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA37 /* AppIcon.icns */; };
+		AAAAAAAAAAAAAAAAAAAAAA38 /* actions-black.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA39 /* actions-black.png */; };
+		AAAAAAAAAAAAAAAAAAAAAA3A /* actions-white.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA3B /* actions-white.png */; };
+		AAAAAAAAAAAAAAAAAAAAAA3C /* front-black.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA3D /* front-black.png */; };
+		AAAAAAAAAAAAAAAAAAAAAA3E /* front-gaze-black.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA3F /* front-gaze-black.png */; };
+		AAAAAAAAAAAAAAAAAAAAAA40 /* front-gaze-white.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA41 /* front-gaze-white.png */; };
+		AAAAAAAAAAAAAAAAAAAAAA42 /* front-white.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA43 /* front-white.png */; };
+		AAAAAAAAAAAAAAAAAAAAAA44 /* heixiu.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA45 /* heixiu.png */; };
+		AAAAAAAAAAAAAAAAAAAAAA46 /* walk-black.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA47 /* walk-black.png */; };
+		AAAAAAAAAAAAAAAAAAAAAA48 /* walk-white.png in Resources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA49 /* walk-white.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AAAAAAAAAAAAAAAAAAAAAAAD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAAF /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "main.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA4A /* Build.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Build.xcconfig"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA11 /* CatPose.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatPose.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA13 /* LandingCrater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LandingCrater.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA15 /* Particle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Particle.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA17 /* PetBrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PetBrain.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA19 /* PetConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PetConfiguration.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA1B /* PreviewRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PreviewRenderer.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA1D /* SelfTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SelfTest.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA4B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA1F /* CatSprites.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CatSprites.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA21 /* CraterArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CraterArt.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA23 /* HeixiuSprite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HeixiuSprite.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA25 /* PetEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PetEffects.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA37 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = "AppIcon.icns"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA39 /* actions-black.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "actions-black.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA3B /* actions-white.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "actions-white.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA3D /* front-black.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "front-black.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA3F /* front-gaze-black.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "front-gaze-black.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA41 /* front-gaze-white.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "front-gaze-white.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA43 /* front-white.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "front-white.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA45 /* heixiu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "heixiu.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA47 /* walk-black.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walk-black.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA49 /* walk-white.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walk-white.png"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA27 /* InputMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InputMonitor.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA29 /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Log.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA2B /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Settings.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA2D /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Onboarding.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA2F /* PetController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PetController.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA31 /* PetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PetViews.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA33 /* SettingsWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsWindow.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA35 /* StatusMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StatusMenu.swift"; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA5 /* LuoXiaoHei.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LuoXiaoHei.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAAAAAAAAAAAAAAAAAAAAAA8 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AAAAAAAAAAAAAAAAAAAAAAA3 = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAAA6 /* LuoXiaoHei */,
+				AAAAAAAAAAAAAAAAAAAAAAA4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA6 /* LuoXiaoHei */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAA4C /* App */,
+				AAAAAAAAAAAAAAAAAAAAAA4D /* Core */,
+				AAAAAAAAAAAAAAAAAAAAAA4E /* Diagnostics */,
+				AAAAAAAAAAAAAAAAAAAAAA4F /* Rendering */,
+				AAAAAAAAAAAAAAAAAAAAAA50 /* Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA51 /* System */,
+				AAAAAAAAAAAAAAAAAAAAAA52 /* UI */,
+				AAAAAAAAAAAAAAAAAAAAAA4A /* Build.xcconfig */,
+				AAAAAAAAAAAAAAAAAAAAAA4B /* Info.plist */,
+			);
+			path = "LuoXiaoHei";
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAA4C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAAAD /* AppDelegate.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAAF /* main.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAA4D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAA11 /* CatPose.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA13 /* LandingCrater.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA15 /* Particle.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA17 /* PetBrain.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA19 /* PetConfiguration.swift */,
+			);
+			path = "Core";
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAA4E /* Diagnostics */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAA1B /* PreviewRenderer.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA1D /* SelfTest.swift */,
+			);
+			path = "Diagnostics";
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAA4F /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAA1F /* CatSprites.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA21 /* CraterArt.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA23 /* HeixiuSprite.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA25 /* PetEffects.swift */,
+			);
+			path = "Rendering";
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAA50 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAA37 /* AppIcon.icns */,
+				AAAAAAAAAAAAAAAAAAAAAA39 /* actions-black.png */,
+				AAAAAAAAAAAAAAAAAAAAAA3B /* actions-white.png */,
+				AAAAAAAAAAAAAAAAAAAAAA3D /* front-black.png */,
+				AAAAAAAAAAAAAAAAAAAAAA3F /* front-gaze-black.png */,
+				AAAAAAAAAAAAAAAAAAAAAA41 /* front-gaze-white.png */,
+				AAAAAAAAAAAAAAAAAAAAAA43 /* front-white.png */,
+				AAAAAAAAAAAAAAAAAAAAAA45 /* heixiu.png */,
+				AAAAAAAAAAAAAAAAAAAAAA47 /* walk-black.png */,
+				AAAAAAAAAAAAAAAAAAAAAA49 /* walk-white.png */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAA51 /* System */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAA27 /* InputMonitor.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA29 /* Log.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA2B /* Settings.swift */,
+			);
+			path = "System";
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAA52 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAA2D /* Onboarding.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA2F /* PetController.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA31 /* PetViews.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA33 /* SettingsWindow.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA35 /* StatusMenu.swift */,
+			);
+			path = "UI";
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAAA5 /* LuoXiaoHei.app */,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAAAAAAAAAAAAAAAAAAAAAA2 /* LuoXiaoHei */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAAAB /* Build configuration list for PBXNativeTarget "LuoXiaoHei" */;
+			buildPhases = (
+				AAAAAAAAAAAAAAAAAAAAAAA7 /* Sources */,
+				AAAAAAAAAAAAAAAAAAAAAAA8 /* Frameworks */,
+				AAAAAAAAAAAAAAAAAAAAAAA9 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = LuoXiaoHei;
+			productName = LuoXiaoHei;
+			productReference = AAAAAAAAAAAAAAAAAAAAAAA5 /* LuoXiaoHei.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAAAAAAAAAAAAAAAAAAAAAA1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; };
+			buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAAAA /* Build configuration list for PBXProject "LuoXiaoHei" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = ("zh-Hans", en, Base);
+			mainGroup = AAAAAAAAAAAAAAAAAAAAAAA3;
+			productRefGroup = AAAAAAAAAAAAAAAAAAAAAAA4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (AAAAAAAAAAAAAAAAAAAAAAA2 /* LuoXiaoHei */);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAAAAAAAAAAAAAAAAAAAAAA9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAAAAAAAAAAAAAAAAAAAAA36 /* AppIcon.icns in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA38 /* actions-black.png in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA3A /* actions-white.png in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA3C /* front-black.png in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA3E /* front-gaze-black.png in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA40 /* front-gaze-white.png in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA42 /* front-white.png in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA44 /* heixiu.png in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA46 /* walk-black.png in Resources */,
+				AAAAAAAAAAAAAAAAAAAAAA48 /* walk-white.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAAAAAAAAAAAAAAAAAAAAAA7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAAAAAAAAAAAAAAAAAAAAAAC /* AppDelegate.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAAAE /* main.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA10 /* CatPose.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA12 /* LandingCrater.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA14 /* Particle.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA16 /* PetBrain.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA18 /* PetConfiguration.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA1A /* PreviewRenderer.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA1C /* SelfTest.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA1E /* CatSprites.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA20 /* CraterArt.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA22 /* HeixiuSprite.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA24 /* PetEffects.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA26 /* InputMonitor.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA28 /* Log.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA2A /* Settings.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA2C /* Onboarding.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA2E /* PetController.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA30 /* PetViews.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA32 /* SettingsWindow.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA34 /* StatusMenu.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AAAAAAAAAAAAAAAAAAAAAA53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SDKROOT = macosx;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AAAAAAAAAAAAAAAAAAAAAA54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SDKROOT = macosx;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		AAAAAAAAAAAAAAAAAAAAAA55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AAAAAAAAAAAAAAAAAAAAAA4A /* Build.xcconfig */;
+			buildSettings = {
+				PRODUCT_MODULE_NAME = LuoXiaoHei;
+			};
+			name = Debug;
+		};
+		AAAAAAAAAAAAAAAAAAAAAA56 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AAAAAAAAAAAAAAAAAAAAAA4A /* Build.xcconfig */;
+			buildSettings = {
+				PRODUCT_MODULE_NAME = LuoXiaoHei;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAAAAAAAAAAAAAAAAAAAAAAA /* Build configuration list for PBXProject "LuoXiaoHei" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAAAAAAAAAAAAAAAAAAAA53 /* Debug */,
+				AAAAAAAAAAAAAAAAAAAAAA54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAAAAAAAAAAAAAAAAAAAAAAB /* Build configuration list for PBXNativeTarget "LuoXiaoHei" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAAAAAAAAAAAAAAAAAAAA55 /* Debug */,
+				AAAAAAAAAAAAAAAAAAAAAA56 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AAAAAAAAAAAAAAAAAAAAAAA1 /* Project object */;
+}

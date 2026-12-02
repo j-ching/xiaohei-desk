@@ -1,25 +1,41 @@
-# xiaohei-desk
+# 罗小黑桌宠
 
-罗小黑桌面宠物 —— 让小黑趴在你的桌角，陪你写代码、开会、摸鱼。
+罗小黑是一个原生 AppKit 菜单栏应用，支持 macOS 13 或更新版本。
 
-> 粉丝向个人项目，非官方。罗小黑角色形象版权归原作（寒木春华 / MTJJ）所有。
+## 构建和运行
 
-## 名字
+在 Xcode 中打开 `LuoXiaoHei.xcodeproj`，选择共享的 `LuoXiaoHei` Scheme 和 `My Mac`，按 `⌘R` 运行。工程默认使用本地签名。
 
-xiaohei-desk = 小黑 + 桌面：一只趴在桌面上的小黑。
+在终端运行 `./build.sh` 也能生成 `build/罗小黑.app`。脚本会优先使用 Xcode。如果机器只安装了 Xcode Command Line Tools，脚本会为当前 Mac 的架构构建并签名。运行前请先退出旧进程。
 
-## 规划功能
+开启 macOS「输入监控」后可使用打字和飞字。设置通过原有的 `com.xiaohei.desktoppet` 偏好域读取和保存。
 
-- [ ] 透明无边框窗口，小黑常驻桌面角落
-- [ ] 帧动画：idle / 走路 / 睡觉 / 被戳反应
-- [ ] 鼠标互动：拖拽、戳一戳、投喂
-- [ ] 键盘陪伴：随打字节奏做出反应（可选）
-- [ ] 托盘菜单：切换动作 / 开机自启 / 退出
+## 代码和资源
 
-## 技术选型（待定）
+| 目录 | 职责 |
+| --- | --- |
+| `LuoXiaoHei/App` | AppKit 入口和应用生命周期，负责连接菜单、窗口和输入服务 |
+| `LuoXiaoHei/Core` | 桌宠状态、动作、运动与落地逻辑，可独立运行 |
+| `LuoXiaoHei/Rendering` | 位图动画、嘿咻、粒子和落地坑绘制 |
+| `LuoXiaoHei/UI` | 桌宠窗口、菜单栏、设置和授权引导 |
+| `LuoXiaoHei/System` | macOS 输入监听、偏好存储和日志 |
+| `LuoXiaoHei/Diagnostics` | 无窗口的行为自测和渲染预览 |
+| `LuoXiaoHei/Resources` | 随应用打包的角色素材和应用图标 |
+| `reference`、`previews` | 设计参考和演示素材 |
 
-候选：Tauri（Rust + Web 前端，体积小、权限模型清晰）或 Electron（生态成熟、上手快）。
+应用版本、Bundle ID 与 macOS 最低版本定义在 `LuoXiaoHei/Build.xcconfig`。应用元数据放在 `LuoXiaoHei/Info.plist`。
 
-## 状态
+## 验证
 
-仓库已创建，工程骨架待搭建。
+```sh
+APP_BINARY=build/罗小黑.app/Contents/MacOS/LuoXiaoHei
+"$APP_BINARY" --version
+"$APP_BINARY" --selftest
+"$APP_BINARY" --render-previews /tmp/xiaohei-previews
+```
+
+自测使用内存中的配置，覆盖落地坑、按键字符、桌宠状态切换和嘿咻召唤。
+
+## 版权说明
+
+粉丝向个人项目，非官方、非商业。罗小黑角色形象及相关官方参考图（`reference/`）版权归原作（寒木春华 / MTJJ）所有，此处仅作设计参考与学习用途；如原作方提出异议将立即移除相关素材。
